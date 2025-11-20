@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Formulario en HTML</h1>
+
+        <form class="form">
+
+            <h3>Formulario de contacto</h3>
+
+            <p>
+                Completa la siguiente informacion para enviarnos un mensaje. 
+                Este ejercicio forma parte del laboratorio 5.
+            </p>
+
+            <label for="nombre">Tu nombre:</label>
+            <input type="text" id="nombre" class="box" required>
+
+            <label for="correo">Tu correo electronico:</label>
+            <input type="email" id="correo" class="box" required>
+
+            <label for="mensaje">Tu mensaje:</label>
+            <textarea id="mensaje" cols="30" rows="6"></textarea>
+
+            <input type="submit" value="Enviar" class="submit">
+
+        </form>
+
+    </div>
+
+</body>
+</html>
